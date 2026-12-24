@@ -56,3 +56,7 @@ backend/datasets/CIC-IDS2017/*.csv
 .idea/
 .vscode/
 *.swp
+
+# Keep local monitoring records out of public builds
+backend/data/threat_intel.db*
+backend/data/forensics/
